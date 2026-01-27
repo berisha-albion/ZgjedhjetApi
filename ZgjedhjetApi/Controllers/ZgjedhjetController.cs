@@ -159,8 +159,6 @@ namespace ZgjedhjetApi.Controllers
             }
             else
             {
-                // If "TeGjitha" or no party selected, we sum every column one by one
-                // This is the safest way for the compiler to handle it
                 results.Add(new PartiaVotesResponse { Partia = "Partia111", TotalVota = await query.SumAsync(x => x.Partia111) });
                 results.Add(new PartiaVotesResponse { Partia = "Partia112", TotalVota = await query.SumAsync(x => x.Partia112) });
                 results.Add(new PartiaVotesResponse { Partia = "Partia113", TotalVota = await query.SumAsync(x => x.Partia113) });
